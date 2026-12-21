@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="综述 Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications 的详细解读。">
   <title>学习增强算法综述解读 | 赵海亮</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&amp;family=Noto+Serif+SC:wght@400;500;600;700&amp;family=Source+Serif+4:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css?v=20261020b">
-  <script src="/js/mathjax-config.js"></script>
+  <link rel="stylesheet" href="../css/style.css?v=20261221b">
+  <script src="../js/mathjax-config.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
   <header class="site-header"><nav class="nav container" aria-label="主导航">
-    <a class="brand" href="/index_zh.html"><span class="brand-mark">HZ</span> 赵海亮</a>
-    <div class="nav-links"><a href="/index_zh.html#contributions">研究工作</a><a href="/index_zh.html#publications">代表论文</a><details class="mobile-menu"><summary>目录</summary><div class="mobile-menu-panel"><a href="/index_zh.html">首页</a><a href="/index_zh.html#contributions">研究工作</a><a href="/index_zh.html#publications">代表论文</a></div></details><a class="lang-link" href="/works/laa.html" lang="en">English</a></div>
+    <a class="brand" href="../index_zh.html">赵海亮</a>
+    <div class="nav-links"><a href="../index_zh.html#contributions">研究工作</a><a href="../index_zh.html#publications">代表论文</a><details class="mobile-menu"><summary>目录</summary><div class="mobile-menu-panel"><a href="../index_zh.html">首页</a><a href="../index_zh.html#contributions">研究工作</a><a href="../index_zh.html#publications">代表论文</a></div></details><a class="lang-link" href="./laa.html" lang="en">English</a></div>
   </nav></header>
 
   <main>
@@ -25,7 +25,7 @@
       <h1>Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications</h1>
       <p class="article-deck">预测准确时，算法能得到多少收益？预测失准时，最坏结果是否仍然可控？当算法进入真实系统后，原有保证还缺少哪些条件？</p>
       <p class="article-authors">Hailiang Zhao, Xueyan Tang, Peng Chen, Zenong Ye, Tianjun Zhu, Jianwei Yin, and Shuiguang Deng</p>
-      <div class="article-actions"><a class="button button-primary" href="https://arxiv.org/abs/2609.04787" target="_blank" rel="noopener">论文 &#8599;</a><a class="button button-secondary" href="https://arxiv.org/pdf/2609.04787" target="_blank" rel="noopener">PDF &#8599;</a><a class="button button-secondary" href="/index_zh.html#contributions">返回代表性工作</a></div>
+      <div class="article-actions"><a class="button button-primary" href="https://arxiv.org/abs/2609.04787" target="_blank" rel="noopener">论文 &#8599;</a><a class="button button-secondary" href="https://arxiv.org/pdf/2609.04787" target="_blank" rel="noopener">PDF &#8599;</a><a class="button button-secondary" href="../index_zh.html#contributions">返回代表性工作</a></div>
     </div></section>
 
     <article class="article-main article-shell article-body">
@@ -112,7 +112,7 @@
 
       <h2>5. 第二条分类轴：别把“已有上界”和“达到极限”混为一谈</h2>
       <p>分类轴 B 独立记录定理层面的证据。<span class="term">E0</span> 表示综述记录了已达到的上界，但在同一模型中没有配对记录匹配的下界。<span class="term">E1</span> 表示在相同预测模型、误差度量、对手、比较基准和计算条件下，上下界具有匹配的渐近依赖关系。</p>
-      <div class="table-scroll"><table class="technical-table">
+      <div class="table-scroll"><table class="technical-table comparison-table">
         <caption>如何同时阅读两条分类轴</caption>
         <thead><tr><th>代表性结果</th><th>构造机制</th><th>证据</th><th>含义</th></tr></thead>
         <tbody>
@@ -180,11 +180,11 @@
       <h2>9. 接下来值得研究什么</h2>
       <p>综述最后提出四组相互关联的问题：如何在优化目标中给预测定价，如何建立更一般的组合演算，如何处理由策略引起的误差以及对抗性和策略性误差，如何让实验基准真正可比较。贯穿全文的方法论是，预测应被视为一种类型明确、可能出错并且具有成本的算法输入，而不是笼统的“智能”。任何保证都属于预测、决策、状态、目标与比较基准构成的完整契约。</p>
 
-      <section class="article-related"><h2>相关研究脉络</h2><div class="article-related-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/cd96cb9a239c37b39dbf34f3f5a4c56f-Abstract-Conference.html" target="_blank" rel="noopener">PFSUM：学习增强 Bahncard problem &#8599;</a><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1e7f61f40d68b2177857bfcb195a507-Abstract-Conference.html" target="_blank" rel="noopener">Guard：鲁棒学习增强缓存算法 &#8599;</a><a href="/works/rpb_zh.html">RPB：逼近最优鲁棒性的分页算法</a></div></section>
+      <section class="article-related"><h2>相关研究脉络</h2><div class="article-related-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/cd96cb9a239c37b39dbf34f3f5a4c56f-Abstract-Conference.html" target="_blank" rel="noopener">PFSUM：学习增强 Bahncard problem &#8599;</a><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1e7f61f40d68b2177857bfcb195a507-Abstract-Conference.html" target="_blank" rel="noopener">Guard：鲁棒学习增强缓存算法 &#8599;</a><a href="./rpb_zh.html">RPB：逼近最优鲁棒性的分页算法</a></div></section>
     </article>
   </main>
 
-  <footer class="site-footer"><div class="container footer-inner"><span>&copy; 2026 赵海亮 &middot; 浙江大学</span><span><a href="/index_zh.html">首页</a></span></div></footer>
-  <script src="/js/site.js"></script>
+  <footer class="site-footer"><div class="container footer-inner"><span>&copy; 2026 赵海亮 &middot; 浙江大学</span><span><a href="../index_zh.html">首页</a></span></div></footer>
+  <script src="../js/site.js"></script>
 </body>
 </html>
